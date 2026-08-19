@@ -1,8 +1,10 @@
+
+
   !["Banner"](banner.png)
 
 # Free Yourself
 
-My Swift Student Challange 2021 project.
+My Swift Student Challenge 2021 project.
 
 Free Yourself's my main purpose is teaching people about addictions and showing how anyone get addicted.
 
